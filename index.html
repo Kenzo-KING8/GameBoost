@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameBoost: an honest Windows optimizer for gamers</title>
+<meta name="description" content="GameBoost is a free Windows 10/11 tool with game profiles, reversible tweaks, live performance monitoring and Vivid Gaming. No ads, no accounts, no tracking.">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="top"><div class="wrap bar">
+  <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="34" height="34"><span>GAME<b>BOOST</b></span></a>
+  <nav><a href="index.html#features">Features</a><a href="changes.html">What it changes</a><a href="privacy.html">Privacy</a><a href="index.html#faq">FAQ</a>
+  <a class="btn small" href="index.html#download">Download</a></nav>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <img class="logo" src="assets/logo.png" alt="GameBoost logo">
+  <h1>Tune your PC for games,<br><span>honestly.</span></h1>
+  <p class="lead">Game profiles, 28 reversible tweaks, live performance monitoring and a vivid colour mode. No ads. No accounts. No tracking.</p>
+  <div class="cta"><a class="btn" id="download" href="https://github.com/Kenzo-KING8/GameBoost/releases/latest">Download for Windows</a><a class="btn ghost" href="changes.html">See exactly what it changes</a></div>
+  <p class="note">Free · Windows 10 / 11 · 64-bit · runs with administrator permission</p>
+</div>
+
+<section><div class="wrap"><h2>Why you can trust it</h2><p class="sub">A tool that changes system settings should earn your trust. Here is how.</p>
+<div class="grid"><div class="card"><h3>No tracking</h3><p>GameBoost sends no usage data. Its only automatic online request fetches game cover art from Steam.</p></div><div class="card"><h3>Everything is reversible</h3><p>Original values are saved before any change. Switch a tweak off, or use Revert all.</p></div><div class="card"><h3>Nothing hidden</h3><p>All 28 tweaks and every other action are listed on the <a href="changes.html">changes page</a>.</p></div><div class="card"><h3>Restore point built in</h3><p>Create a Windows restore point from inside the app before you change anything.</p></div></div></div></section>
+
+<section id="features"><div class="wrap"><h2>What you get</h2><p class="sub">Everything in one clean window.</p>
+<div class="grid"><div class="card"><div class="ico">🎮</div><h3>Game profiles</h3><p>Set up each game once: power plan, priority and apps to close. Launch it from GameBoost and everything is restored when you quit.</p></div><div class="card"><div class="ico">⚙️</div><h3>28 system tweaks</h3><p>Clear on/off switches with plain-English descriptions. Each one remembers your original value so it can be undone.</p></div><div class="card"><div class="ico">📈</div><h3>Live performance</h3><p>CPU, memory and network graphs, plus the apps using the most RAM, so you know what to close before you play.</p></div><div class="card"><div class="ico">🎨</div><h3>Vivid Gaming</h3><p>Boost colour saturation across the whole screen for punchier visuals. Works as a Windows colour filter, no driver needed.</p></div><div class="card"><div class="ico">⚡</div><h3>Boost tools</h3><p>Auto game detection, one-click RAM trim, DNS switcher, ping test and quick links to the Windows tools gamers use.</p></div><div class="card"><div class="ico">🧹</div><h3>Cleaner and startup</h3><p>Clear temp files and shader caches, and switch off startup apps you do not need.</p></div></div></div></section>
+
+<section><div class="wrap"><div class="shot"><img src="assets/screenshot.png" alt="GameBoost game profiles screen" loading="lazy"></div></div></section>
+
+<section><div class="wrap"><h2>Install in three steps</h2><p class="sub">No installer, no extras.</p>
+<ol class="steps">
+<li><b>Download GameBoost.exe</b> from the button above.</li>
+<li><b>Check the file (recommended).</b> In Command Prompt run <code>certutil -hashfile GameBoost.exe SHA256</code> and compare it with: <code id="sha">REPLACE-WITH-YOUR-BUILD-SHA256</code></li>
+<li><b>Run it</b> and approve the administrator prompt. Create a restore point first if you like.</li>
+</ol></div></section>
+
+<section id="faq"><div class="wrap"><h2>Questions</h2><p class="sub">Straight answers.</p>
+<details><summary>Will it make my games faster?</summary><p>It depends on your PC. Gains are usually modest and show most on older or busy systems. GameBoost does not promise numbers, and each tweak explains what it really does.</p></details>
+<details><summary>Why does it need administrator permission?</summary><p>Some tweaks change system settings such as the registry, power plan and services. Windows only allows that with administrator rights.</p></details>
+<details><summary>Why does Windows show a warning when I run it?</summary><p>New programs without a long reputation can trigger Windows SmartScreen. Check the SHA-256 above to be sure you have the genuine file.</p></details>
+<details><summary>Does it touch my games or anti-cheat?</summary><p>No. GameBoost does not read, modify or inject into game files or game memory. It only changes Windows settings that you switch on.</p></details>
+<details><summary>How do I remove it?</summary><p>Open System Tweaks and press Revert all, then delete GameBoost.exe and the folder <code>%AppData%\GameBoost</code>. Nothing else is installed.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <p>GameBoost is an independent tool and is not affiliated with Microsoft, Valve, Epic Games or any game publisher. All trademarks belong to their owners.</p>
+  <p><a href="changes.html">What it changes</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:YOUR-EMAIL@example.com">Contact</a></p>
+</div></footer>
+</body></html>
